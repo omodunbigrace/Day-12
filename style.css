@@ -1,0 +1,45 @@
+*{
+  box-sizing:border-box;
+}
+body{
+  background-color:F4F7FB;light;
+  font-family:"open sans",sans-serif;
+ font-size:1rem;
+  line-height:1.6;
+  color:teal;#20B2AA;
+  text-align:left;
+
+}
+.card{
+  color:teal;#20B2AA;
+}
+#main-title{
+  color:purple;
+}
+h1,h2,h3,h4{
+  color:brown;
+  font-family:"poppins",sans-serif;
+text-align:center;
+
+}
+p{
+  color:teal;#20B2AA;
+}
+#app{
+  color:black;
+}
+.hero{
+  background-color:black;
+  background-image:url("https://i.ibb.co/Mk3L3jjN/IMG-20261215-WA0003.jpg");
+ background-size:cover;
+  background-position:center;
+  height:200vh;
+}
+.footer {
+  background-color:black;
+  text-align:center;
+}
+.footer p{
+  color:white;
+}
+
